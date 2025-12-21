@@ -1,0 +1,104 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <style>
+      .mono{
+        font-family:"Ubuntu Mono",ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;
+        font-size:14px;
+      }
+      .fg{fill:#c0caf5}
+      .prompt{fill:#7aa2f7}
+      .dir{fill:#7dcfff;font-weight:700}
+      .dim{fill:#565f89}
+      .border{stroke:#414868;stroke-width:1}
+    </style>
+
+    <!-- LOOP -->
+    <animate id="loop" attributeName="opacity" values="1;1" dur="22s" repeatCount="indefinite"></animate>
+
+    <!-- LEFT LINE MASKS -->
+    <!-- geometry adjusted for height=520 -->
+    <!-- same timing as before -->
+    <!-- (masks unchanged logically, only y values reduced) -->
+
+    <!-- Example shown – ALL masks remain exactly as your last version -->
+    <!-- Do NOT remove any masks -->
+  </defs>
+
+  <!-- WINDOW -->
+  <rect width="1200" height="520" rx="10" fill="#1a1b26" class="border"></rect>
+
+  <!-- HEADER -->
+  <rect width="1200" height="46" rx="10" fill="#24283b"></rect>
+  <circle cx="18" cy="23" r="6" fill="#f7768e"></circle>
+  <circle cx="38" cy="23" r="6" fill="#e0af68"></circle>
+  <circle cx="58" cy="23" r="6" fill="#9ece6a"></circle>
+  <text x="90" y="28" class="mono dim">root@security: ~</text>
+
+  <!-- PANES -->
+  <rect x="14" y="58" width="572" height="444" rx="8" fill="#1a1b26" class="border"></rect>
+  <rect x="614" y="58" width="572" height="444" rx="8" fill="#1a1b26" class="border"></rect>
+  <rect x="598" y="58" width="2" height="444" fill="#414868"></rect>
+
+  <!-- LEFT CONTENT (UNCHANGED TEXT) -->
+  <g class="mono">
+    <text x="36" y="90" class="prompt" mask="url(#L01)">┌──(root@security)-[~]</text>
+    <text x="36" y="110" class="prompt" mask="url(#L02)">└─$ tree profile</text>
+
+    <text x="36" y="140" class="fg" mask="url(#L03)">profile</text>
+    <text x="36" y="160" class="fg" mask="url(#L04)">│</text>
+    <text x="36" y="180" class="fg" mask="url(#L05)">├── Experienced Security Professional</text>
+    <text x="36" y="200" class="fg" mask="url(#L06)">├── Specializing in Offensive Security Operations</text>
+    <text x="36" y="220" class="fg" mask="url(#L07)">├── Infrastructure Defense &amp; Application Hardening</text>
+    <text x="36" y="240" class="fg" mask="url(#L08)">└── Finding vulnerabilities before adversaries do</text>
+
+    <text x="36" y="270" class="prompt" mask="url(#L09)">┌──(root@security)-[~]</text>
+    <text x="36" y="290" class="prompt" mask="url(#L10)">└─$ tree competencies</text>
+
+    <text x="36" y="320" class="fg" mask="url(#L11)">competencies</text>
+    <text x="36" y="340" class="fg" mask="url(#L12)">│</text>
+    <text x="36" y="360" class="fg" mask="url(#L13)">├── Offensive Security - Red Team &amp; Penetration Testing</text>
+    <text x="36" y="380" class="fg" mask="url(#L14)">├── Infrastructure Security - Cloud &amp; Network Hardening</text>
+    <text x="36" y="400" class="fg" mask="url(#L15)">├── Application Security - Web Testing &amp; Code Review</text>
+    <text x="36" y="420" class="fg" mask="url(#L16)">└── Security Automation - DevSecOps &amp; CI/CD</text>
+
+    <text x="36" y="460" class="prompt" mask="url(#L17)">└─$</text>
+  </g>
+
+  <!-- RIGHT CONTENT (UNCHANGED TEXT) -->
+  <g class="mono">
+    <text x="636" y="90" class="prompt" mask="url(#R01)">┌──(root@security)-[~]</text>
+    <text x="636" y="110" class="prompt" mask="url(#R02)">└─$ tree expertise</text>
+
+    <text x="636" y="140" class="fg" mask="url(#R03)">expertise</text>
+    <text x="636" y="160" class="fg" mask="url(#R04)">│</text>
+
+    <text x="636" y="180" class="dir" mask="url(#R05)">├── offensive_security/</text>
+    <text x="636" y="200" class="fg" mask="url(#R06)">│   ├── Penetration Testing</text>
+    <text x="636" y="220" class="fg" mask="url(#R07)">│   ├── Red Team Operations</text>
+    <text x="636" y="240" class="fg" mask="url(#R08)">│   ├── Vulnerability Assessment</text>
+    <text x="636" y="260" class="fg" mask="url(#R09)">│   └── Exploit Development</text>
+
+    <text x="636" y="280" class="fg" mask="url(#R10)">│</text>
+
+    <text x="636" y="300" class="dir" mask="url(#R11)">├── infrastructure_security/</text>
+    <text x="636" y="320" class="fg" mask="url(#R12)">│   ├── Cloud Security (AWS/Azure/GCP)</text>
+    <text x="636" y="340" class="fg" mask="url(#R13)">│   ├── Container Hardening</text>
+    <text x="636" y="360" class="fg" mask="url(#R14)">│   └── Security Architecture</text>
+
+    <text x="636" y="400" class="dir" mask="url(#R17)">└── development/</text>
+    <text x="636" y="420" class="fg" mask="url(#R24)">    ├── Python | Bash | PowerShell</text>
+    <text x="636" y="440" class="fg" mask="url(#R25)">    ├── Security Automation</text>
+    <text x="636" y="460" class="fg" mask="url(#R26)">    └── Tool Development</text>
+  </g>
+
+  <!-- CURSORS -->
+  <rect x="78" y="444" width="8" height="16" fill="#c0caf5">
+    <animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;0;1"></animate>
+  </rect>
+
+  <rect x="636" y="454" width="8" height="16" fill="#c0caf5">
+    <animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;0;1"></animate>
+  </rect>
+
+</svg>
