@@ -1,0 +1,65 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .mono { font-family:"Ubuntu Mono", ui-monospace, monospace; }
+      .bg { fill:#0b1020; }
+      .panel { fill:#0f172a; stroke:#243047; }
+      .t { fill:#e5e7eb; }
+      .m { fill:#94a3b8; }
+      .good { fill:#9ece6a; }
+      .warn { fill:#e0af68; }
+      .bad { fill:#f7768e; }
+      .line { stroke:#38bdf8; stroke-width:2; opacity:0.7; }
+    </style>
+
+    <linearGradient id="scan" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"></stop>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.35"></stop>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" rx="14" class="bg"></rect>
+
+  <rect x="18" y="18" width="1164" height="324" rx="14" class="panel"></rect>
+  <text x="40" y="54" class="mono t" font-size="18">SOC Dashboard</text>
+  <text x="40" y="78" class="mono m" font-size="14">Signal over noise • validated findings • operational visibility</text>
+
+  <!-- KPI cards -->
+  <g class="mono">
+    <rect x="40" y="100" width="340" height="90" rx="12" fill="#0b1220" stroke="#243047"></rect>
+    <text x="60" y="130" class="m" font-size="13">Risk Index</text>
+    <text x="60" y="170" class="t" font-size="28">37</text>
+    <text x="110" y="170" class="m" font-size="16">/ 100</text>
+
+    <rect x="410" y="100" width="340" height="90" rx="12" fill="#0b1220" stroke="#243047"></rect>
+    <text x="430" y="130" class="m" font-size="13">Validated Findings</text>
+    <text x="430" y="170" class="good" font-size="28">12</text>
+    <text x="475" y="170" class="m" font-size="16">this week</text>
+
+    <rect x="780" y="100" width="380" height="90" rx="12" fill="#0b1220" stroke="#243047"></rect>
+    <text x="800" y="130" class="m" font-size="13">False Positives Filtered</text>
+    <text x="800" y="170" class="warn" font-size="28">84</text>
+    <text x="845" y="170" class="m" font-size="16">auto-dedup</text>
+  </g>
+
+  <!-- Timeline panel -->
+  <rect x="40" y="210" width="1120" height="112" rx="12" fill="#0b1220" stroke="#243047"></rect>
+  <text x="60" y="240" class="mono m" font-size="13">Scan Telemetry</text>
+
+  <!-- grid lines -->
+  <g>
+    <line x1="60" y1="300" x2="1140" y2="300" class="line"></line>
+    <line x1="60" y1="280" x2="1140" y2="280" class="line" opacity="0.25"></line>
+    <line x1="60" y1="260" x2="1140" y2="260" class="line" opacity="0.25"></line>
+  </g>
+
+  <!-- simple sparkline -->
+  <polyline fill="none" stroke="#22d3ee" stroke-width="3" points="60,300 140,288 220,292 300,270 380,276 460,258 540,268 620,246 700,262 780,238 860,252 940,240 1020,250 1140,236"></polyline>
+
+  <!-- scanning shimmer -->
+  <rect x="40" y="210" width="220" height="112" fill="url(#scan)" opacity="0.0">
+    <animate attributeName="opacity" values="0;0.35;0" dur="2s" repeatCount="indefinite"></animate>
+    <animate attributeName="x" values="40;940" dur="2s" repeatCount="indefinite"></animate>
+  </rect>
+</svg>
