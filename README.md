@@ -4,7 +4,7 @@
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ChathurangaBW/ChathurangaBW/refs/heads/main/download%20(5).svg"
+  <img src="https://raw.githubusercontent.com/ChathurangaBW/ChathurangaBW/refs/heads/main/download%20(4).svg"
        alt="Infrastructure Security Terminal"
        width="100%" />
 </p>
