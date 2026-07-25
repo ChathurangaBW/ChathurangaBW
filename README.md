@@ -1,13 +1,15 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="ChathurangaBW"/>
+  <img src="./assets/hero.svg" width="100%" alt="Sniffer — ChathurangaBW"/>
+</p>
+
+<h1 align="center">Sniffer</h1>
+
+<p align="center">
+  <strong>Offensive Security&nbsp;&nbsp;·&nbsp;&nbsp;Security Research&nbsp;&nbsp;·&nbsp;&nbsp;Automation</strong>
 </p>
 
 <p align="center">
-  <strong>Offensive Security&nbsp;&nbsp;·&nbsp;&nbsp;Security Research&nbsp;&nbsp;·&nbsp;&nbsp;Applied AI</strong>
-</p>
-
-<p align="center">
-  Open-source work across cybersecurity, automation, and intelligent tooling.
+  Security tooling, reverse engineering, vulnerability research, and open-source automation.
 </p>
 
 <p align="center">
