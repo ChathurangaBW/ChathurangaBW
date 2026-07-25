@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Chathuranga BW — Security Research and Engineering"/>
+  <img src="./assets/hero.svg" width="100%" alt="Animated terminal portfolio exploring skills and selected projects"/>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <img width="88%" src="./assets/profile-summary.svg" alt="Chathuranga BW GitHub activity overview"/>
+  <img width="88%" src="./assets/profile-summary.svg" alt="Animated GitHub contribution and repository activity overview"/>
 </p>
 
 <p align="center">
