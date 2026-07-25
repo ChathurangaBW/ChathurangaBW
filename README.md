@@ -1,15 +1,13 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Sniffer — ChathurangaBW"/>
-</p>
-
-<h1 align="center">Sniffer</h1>
-
-<p align="center">
-  <strong>Offensive Security&nbsp;&nbsp;·&nbsp;&nbsp;Security Research&nbsp;&nbsp;·&nbsp;&nbsp;Automation</strong>
+  <img src="./assets/hero.svg" width="100%" alt="Chathuranga BW — Security Research and Engineering"/>
 </p>
 
 <p align="center">
-  Security tooling, reverse engineering, vulnerability research, and open-source automation.
+  <strong>Security Research&nbsp;&nbsp;·&nbsp;&nbsp;Offensive Engineering&nbsp;&nbsp;·&nbsp;&nbsp;Automation</strong>
+</p>
+
+<p align="center">
+  Practical tools, disciplined research, and technically rigorous open-source work.
 </p>
 
 <p align="center">
@@ -28,7 +26,7 @@
 </p>
 
 <p align="center">
-  <img width="86%" src="./assets/activity.svg" alt="Sniffer activity panel"/>
+  <img width="72%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ChathurangaBW&theme=github_dark" alt="GitHub activity overview"/>
 </p>
 
 <p align="center">
