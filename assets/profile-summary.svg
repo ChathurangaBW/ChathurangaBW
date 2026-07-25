@@ -1,101 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
-  <title id="title">Chathuranga BW GitHub activity</title>
-  <desc id="desc">Animated GitHub profile summary displaying Chathuranga BW without alternate names.</desc>
-
+  <title id="title">GitHub activity overview</title>
+  <desc id="desc">Animated contribution summary with repository statistics and yearly activity graph.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080c12"/>
-      <stop offset="1" stop-color="#0d131c"/>
-    </linearGradient>
-    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#60a5fa"/>
-      <stop offset="1" stop-color="#67e8f9"/>
-    </linearGradient>
-    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4ade80" stop-opacity="0.72"/>
-      <stop offset="1" stop-color="#4ade80" stop-opacity="0.04"/>
-    </linearGradient>
-    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.10"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="2.2" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080c12"/><stop offset="1" stop-color="#0d131c"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4ade80" stop-opacity="0.72"/><stop offset="1" stop-color="#4ade80" stop-opacity="0.04"/></linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.10"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <clipPath id="frame"><rect x="5" y="5" width="1090" height="290" rx="12"/></clipPath>
-    <style>
-      .sans{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}
-    </style>
+    <style>.sans{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}</style>
   </defs>
-
   <g clip-path="url(#frame)">
     <rect x="5" y="5" width="1090" height="290" rx="12" fill="url(#bg)"/>
-
     <g transform="translate(44 42)">
-      <text x="0" y="0" class="sans" font-size="30" font-weight="650" fill="url(#brand)">Chathuranga BW</text>
-      <text x="0" y="27" class="mono" font-size="11" letter-spacing="2.2" fill="#64748b">GITHUB / CHATHURANGABW</text>
-
+      <text x="0" y="0" class="sans" font-size="27" font-weight="650" fill="url(#brand)">GITHUB ACTIVITY</text>
+      <text x="0" y="27" class="mono" font-size="11" letter-spacing="2.2" fill="#64748b">PUBLIC ENGINEERING FOOTPRINT</text>
       <g transform="translate(0 72)" class="sans" font-size="15" fill="#9fb0c3">
-        <g transform="translate(0 0)">
-          <circle cx="9" cy="-5" r="8" fill="none" stroke="#7c8da1" stroke-width="1.7"/>
-          <path d="M5 -5h8M9 -9v8" stroke="#7c8da1" stroke-width="1.5" stroke-linecap="round"/>
-          <text x="30" y="0">503 Contributions on GitHub</text>
-        </g>
-        <g transform="translate(0 36)">
-          <rect x="2" y="-13" width="14" height="16" rx="2" fill="none" stroke="#7c8da1" stroke-width="1.7"/>
-          <path d="M5 7h8" stroke="#7c8da1" stroke-width="1.7" stroke-linecap="round"/>
-          <text x="30" y="0">28 Public Repositories</text>
-        </g>
-        <g transform="translate(0 72)">
-          <circle cx="9" cy="-5" r="8" fill="none" stroke="#7c8da1" stroke-width="1.7"/>
-          <path d="M9 -10v6l4 2" fill="none" stroke="#7c8da1" stroke-width="1.7" stroke-linecap="round"/>
-          <text x="30" y="0">Joined GitHub 13 years ago</text>
-        </g>
-        <g transform="translate(0 108)">
-          <path d="M9 -14c5 0 9 4 9 9 0 7-9 14-9 14S0 2 0-5c0-5 4-9 9-9Z" fill="none" stroke="#7c8da1" stroke-width="1.7"/>
-          <circle cx="9" cy="-5" r="2.5" fill="#7c8da1"/>
-          <text x="30" y="0">root@kali</text>
-        </g>
+        <g><circle cx="9" cy="-5" r="8" fill="none" stroke="#7c8da1" stroke-width="1.7"/><path d="M5 -5h8M9 -9v8" stroke="#7c8da1" stroke-width="1.5" stroke-linecap="round"/><text x="30" y="0">503 Contributions on GitHub</text></g>
+        <g transform="translate(0 36)"><rect x="2" y="-13" width="14" height="16" rx="2" fill="none" stroke="#7c8da1" stroke-width="1.7"/><path d="M5 7h8" stroke="#7c8da1" stroke-width="1.7" stroke-linecap="round"/><text x="30" y="0">28 Public Repositories</text></g>
+        <g transform="translate(0 72)"><circle cx="9" cy="-5" r="8" fill="none" stroke="#7c8da1" stroke-width="1.7"/><path d="M9 -10v6l4 2" fill="none" stroke="#7c8da1" stroke-width="1.7" stroke-linecap="round"/><text x="30" y="0">Joined GitHub 13 years ago</text></g>
+        <g transform="translate(0 108)"><path d="M9 -14c5 0 9 4 9 9 0 7-9 14-9 14S0 2 0-5c0-5 4-9 9-9Z" fill="none" stroke="#7c8da1" stroke-width="1.7"/><circle cx="9" cy="-5" r="2.5" fill="#7c8da1"/><text x="30" y="0">Linux · Cloud · Security</text></g>
       </g>
     </g>
-
     <g transform="translate(455 35)">
       <text x="325" y="0" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.5" fill="#64748b">CONTRIBUTIONS IN THE LAST YEAR</text>
-
       <g transform="translate(0 24)">
-        <line x1="0" y1="205" x2="565" y2="205" stroke="#334155" stroke-width="1"/>
-        <line x1="565" y1="205" x2="565" y2="0" stroke="#334155" stroke-width="1"/>
-        <g stroke="#1e293b" stroke-width="1">
-          <line x1="0" y1="164" x2="565" y2="164"/>
-          <line x1="0" y1="123" x2="565" y2="123"/>
-          <line x1="0" y1="82" x2="565" y2="82"/>
-          <line x1="0" y1="41" x2="565" y2="41"/>
-        </g>
-
+        <line x1="0" y1="205" x2="565" y2="205" stroke="#334155"/><line x1="565" y1="205" x2="565" y2="0" stroke="#334155"/>
+        <g stroke="#1e293b"><line x1="0" y1="164" x2="565" y2="164"/><line x1="0" y1="123" x2="565" y2="123"/><line x1="0" y1="82" x2="565" y2="82"/><line x1="0" y1="41" x2="565" y2="41"/></g>
         <path d="M0 205 C55 204 82 202 118 202 C150 202 176 194 204 194 C238 194 258 201 289 199 C326 197 345 190 372 181 C407 170 421 178 452 183 C487 188 507 188 526 184 C542 181 550 145 556 110 C560 76 563 38 565 8 L565 205 Z" fill="url(#area)" opacity="0.84"/>
-        <path d="M0 205 C55 204 82 202 118 202 C150 202 176 194 204 194 C238 194 258 201 289 199 C326 197 345 190 372 181 C407 170 421 178 452 183 C487 188 507 188 526 184 C542 181 550 145 556 110 C560 76 563 38 565 8" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round" stroke-dasharray="760" stroke-dashoffset="760" filter="url(#glow)">
-          <animate attributeName="stroke-dashoffset" values="760;0;0" keyTimes="0;0.72;1" dur="6s" repeatCount="indefinite"/>
-        </path>
-        <circle cx="565" cy="8" r="4" fill="#4ade80" filter="url(#glow)">
-          <animate attributeName="r" values="3;7;3" dur="1.8s" repeatCount="indefinite"/>
-        </circle>
-
-        <g class="mono" font-size="9" fill="#64748b">
-          <text x="0" y="224">25/07</text><text x="100" y="224">25/09</text><text x="205" y="224">25/11</text>
-          <text x="310" y="224">26/01</text><text x="415" y="224">26/03</text><text x="520" y="224">26/05</text>
-          <text x="582" y="209">0</text><text x="582" y="168">50</text><text x="582" y="127">100</text>
-          <text x="582" y="86">150</text><text x="582" y="45">200</text><text x="582" y="9">250</text>
-        </g>
+        <path d="M0 205 C55 204 82 202 118 202 C150 202 176 194 204 194 C238 194 258 201 289 199 C326 197 345 190 372 181 C407 170 421 178 452 183 C487 188 507 188 526 184 C542 181 550 145 556 110 C560 76 563 38 565 8" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round" stroke-dasharray="760" stroke-dashoffset="760" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="760;0;0" keyTimes="0;0.72;1" dur="6s" repeatCount="indefinite"/></path>
+        <circle cx="565" cy="8" r="4" fill="#4ade80" filter="url(#glow)"><animate attributeName="r" values="3;7;3" dur="1.8s" repeatCount="indefinite"/></circle>
+        <g class="mono" font-size="9" fill="#64748b"><text x="0" y="224">25/07</text><text x="100" y="224">25/09</text><text x="205" y="224">25/11</text><text x="310" y="224">26/01</text><text x="415" y="224">26/03</text><text x="520" y="224">26/05</text><text x="582" y="209">0</text><text x="582" y="168">50</text><text x="582" y="127">100</text><text x="582" y="86">150</text><text x="582" y="45">200</text><text x="582" y="9">250</text></g>
       </g>
     </g>
-
-    <rect x="-210" y="5" width="180" height="290" fill="url(#sweep)" opacity="0.22">
-      <animate attributeName="x" from="-210" to="1130" dur="10s" repeatCount="indefinite"/>
-    </rect>
+    <rect x="-210" y="5" width="180" height="290" fill="url(#sweep)" opacity="0.22"><animate attributeName="x" from="-210" to="1130" dur="10s" repeatCount="indefinite"/></rect>
   </g>
-
   <rect x="5" y="5" width="1090" height="290" rx="12" fill="none" stroke="#334155" stroke-opacity="0.85"/>
 </svg>
