@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <img width="72%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ChathurangaBW&theme=github_dark" alt="GitHub activity overview"/>
+  <img width="86%" src="./assets/activity.svg" alt="Sniffer activity panel"/>
 </p>
 
 <p align="center">
