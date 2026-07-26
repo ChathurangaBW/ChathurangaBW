@@ -134,7 +134,7 @@
         <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.617;0.623;0.985;1" dur="20s" repeatCount="indefinite"/><text x="54" y="438" class="blue">WebCat</text><text x="160" y="438" class="dim">authorized web-security swarm runtime</text></g>
         <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.634;0.64;0.985;1" dur="20s" repeatCount="indefinite"/><text x="54" y="462" class="blue">Intake</text><text x="160" y="462" class="dim">policy-gated reverse-engineering control plane</text></g>
         <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.651;0.657;0.985;1" dur="20s" repeatCount="indefinite"/><text x="54" y="486" class="blue">SecPloit</text><text x="160" y="486" class="dim">evidence-driven autonomous security research</text></g>
-        <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.668;0.674;0.985;1" dur="20s" repeatCount="indefinite"/><text x="54" y="510" class="blue">T3MP3ST</text><text x="160" y="510" class="dim">multi-agent offensive-security framework</text></g>
+        <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.668;0.674;0.985;1" dur="20s" repeatCount="indefinite"/><text x="54" y="510" class="blue">AppMenu</text><text x="160" y="510" class="dim">Zero-dependency macOS-style global menu bar for GNOME Shell framework</text></g>
 
         <g opacity="0">
           <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.7125;0.7135;0.9825;0.9835;1" calcMode="discrete" dur="20s" repeatCount="indefinite"/>
